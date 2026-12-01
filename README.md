@@ -35,6 +35,7 @@ Trabalho com sistemas corporativos em .NET e construo projetos pessoais exploran
 
 - **Microsoft Azure Fundamentals (AZ-900)**
 - **AWS Certified AI Practitioner (AIF-C01)**
+- **AWS Certified Cloud Practitioner (CLF-C02)**
 
 ---
 
