@@ -1,8 +1,8 @@
 <div align="center">
 
-# Olá, eu sou o Nicholas 👋
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&height=220&text=Nicholas%20Torres&fontSize=50&desc=Dev%20Full%20Stack&descAlignY=70&animation=fadeIn" alt="Nicholas Torres, Dev Full Stack" width="100%">
 
-**Desenvolvedor Backend · C#/.NET e Java/Spring Boot**
+**Olá, eu sou o Nicholas 👋 · C#/.NET, Java/Spring Boot e Angular**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/nicholas-t%C3%B4rres/)
 ![Aberto a vagas remotas](https://img.shields.io/badge/Aberto_a-vagas_remotas-2EA44F?style=for-the-badge)
@@ -10,15 +10,24 @@
 
 </div>
 
-Construo APIs e serviços backend com foco no que sustenta um sistema em produção: eventos que não podem se perder, dados que não podem ficar inconsistentes e serviços que continuam de pé quando outro cai.
+Construo aplicações de ponta a ponta, com o backend como ponto forte e foco no que sustenta um sistema em produção: eventos que não podem se perder, dados que não podem ficar inconsistentes e serviços que continuam de pé quando outro cai.
 
 - 🧩 **Microsserviços e mensageria:** RabbitMQ, Kafka, consumidores idempotentes e Transactional Outbox
 - 🏗️ **APIs REST bem estruturadas:** Clean Architecture, DDD e SOLID
 - ☁️ **Cloud e DevOps:** AWS, Azure, Docker e CI/CD com GitHub Actions
+- 🖥️ **Front-end:** Angular, TypeScript, HTML e CSS
 - 🧪 **Testes automatizados:** xUnit, JUnit e testes de integração com Testcontainers
 - 🤖 **IA aplicada ao backend:** MCP, Amazon Bedrock e LangChain
 - 🏢 **Experiência corporativa** em sistemas da Caixa Econômica Federal: .NET Framework, MVC e código legado
 - 🎓 **Formado** em Análise e Desenvolvimento de Sistemas pela UNIFACS
+
+## 🏅 Certificações
+
+| | Certificação | Código |
+|:-:|---|:-:|
+| <img src="https://skillicons.dev/icons?i=aws" width="28" alt="AWS"> | AWS Certified Cloud Practitioner | CLF-C02 |
+| <img src="https://skillicons.dev/icons?i=aws" width="28" alt="AWS"> | AWS Certified AI Practitioner | AIF-C01 |
+| <img src="https://skillicons.dev/icons?i=azure" width="28" alt="Azure"> | Microsoft Azure Fundamentals | AZ-900 |
 
 ## 🛠️ Stack
 
@@ -57,16 +66,6 @@ Construo APIs e serviços backend com foco no que sustenta um sistema em produç
 ![SOLID](https://img.shields.io/badge/SOLID-0E75B6?style=for-the-badge)
 ![Transactional Outbox](https://img.shields.io/badge/Transactional_Outbox-0E75B6?style=for-the-badge)
 ![Mensageria](https://img.shields.io/badge/Mensageria-0E75B6?style=for-the-badge)
-
-</div>
-
-## 🏅 Certificações
-
-<div align="center">
-
-![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=for-the-badge)
-![AWS Certified AI Practitioner](https://img.shields.io/badge/AWS_Certified-AI_Practitioner-FF9900?style=for-the-badge)
-![Microsoft Azure Fundamentals](https://img.shields.io/badge/Microsoft_Azure-Fundamentals_AZ--900-0078D4?style=for-the-badge)
 
 </div>
 
