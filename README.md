@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Desenvolvedor+Backend+.NET+e+Java;Mensageria+confi%C3%A1vel+e+APIs+resilientes;IA+aplicada+ao+backend+com+MCP+e+Bedrock;3+certifica%C3%A7%C3%B5es+cloud%3A+AWS+e+Azure&font=Fira+Code&size=22&color=58A6FF&center=true&vCenter=true&width=620&height=50&pause=1000" alt="Desenvolvedor Backend .NET e Java">
-
 # Olá, eu sou o Nicholas 👋
+
+**Desenvolvedor Backend · C#/.NET e Java/Spring Boot**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/nicholas-t%C3%B4rres/)
 ![Aberto a vagas remotas](https://img.shields.io/badge/Aberto_a-vagas_remotas-2EA44F?style=for-the-badge)
@@ -10,22 +10,15 @@
 
 </div>
 
-Construo APIs e serviços em **C#/.NET** e **Java/Spring Boot**. Gosto da parte do backend que quase ninguém vê, mas que todo mundo sente quando falha: eventos que não podem se perder, horários que não podem conflitar e serviços que precisam continuar de pé quando outro cai.
+Construo APIs e serviços backend com foco no que sustenta um sistema em produção: eventos que não podem se perder, dados que não podem ficar inconsistentes e serviços que continuam de pé quando outro cai.
 
-- 🏢 **Experiência** com sistemas corporativos da **Caixa Econômica Federal**: .NET Framework, MVC e código legado
-- 🔭 **Construindo** o [OdontoPrime](https://github.com/NICHOLAST0RRES/OdontoPrime), uma API de clínica com Outbox, concorrência controlada no banco e servidor MCP
-- 🤖 **Explorando** IA aplicada ao backend: MCP, Amazon Bedrock e LangChain
+- 🧩 **Microsserviços e mensageria:** RabbitMQ, Kafka, consumidores idempotentes e Transactional Outbox
+- 🏗️ **APIs REST bem estruturadas:** Clean Architecture, DDD e SOLID
+- ☁️ **Cloud e DevOps:** AWS, Azure, Docker e CI/CD com GitHub Actions
+- 🧪 **Testes automatizados:** xUnit, JUnit e testes de integração com Testcontainers
+- 🤖 **IA aplicada ao backend:** MCP, Amazon Bedrock e LangChain
+- 🏢 **Experiência corporativa** em sistemas da Caixa Econômica Federal: .NET Framework, MVC e código legado
 - 🎓 **Formado** em Análise e Desenvolvimento de Sistemas pela UNIFACS
-
-## 🚀 Projetos em destaque
-
-| | Projeto | O que ele mostra |
-|:-:|---|---|
-| <img src="https://raw.githubusercontent.com/NICHOLAST0RRES/OdontoPrime/main/OdontoPrime/wwwroot/img/odontoprime-mark.png" width="48" alt="OdontoPrime"> | **[OdontoPrime](https://github.com/NICHOLAST0RRES/OdontoPrime)**<br><sub>.NET 10 · PostgreSQL · RabbitMQ · Docker</sub> | Gestão de clínica odontológica com agenda à prova de conflito (*exclusion constraint* e *advisory lock*), Transactional Outbox, servidor MCP pra IA operar a agenda com as permissões do token e 160 testes com Testcontainers no CI |
-| <img src="https://skillicons.dev/icons?i=spring" width="48" alt="Spring"> | **[ms-notificacao-clinica](https://github.com/NICHOLAST0RRES/ms-notificacao-clinica)**<br><sub>Java 17 · Spring Boot 4 · Flyway</sub> | O worker de notificações do OdontoPrime: consumidor idempotente (Inbox), retry com DLQ e imagem publicada no GHCR pelo CI |
-| <img src="https://skillicons.dev/icons?i=java" width="48" alt="Java"> | **[Farmacia-PaguePouco-V2](https://github.com/NICHOLAST0RRES/Farmacia-PaguePouco-V2)**<br><sub>Java · Spring Boot 3 · MySQL</sub> | API REST de uma farmácia fictícia, com Spring Security, autenticação JWT e migrations com Flyway |
-
-**Próximo passo:** um agente de agendamento no Telegram, em Java com Spring AI e Amazon Bedrock, usando as ferramentas MCP do OdontoPrime.
 
 ## 🛠️ Stack
 
