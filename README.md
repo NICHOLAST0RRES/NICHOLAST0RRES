@@ -45,9 +45,6 @@ Construo aplicações de ponta a ponta, com o backend como ponto forte e foco no
 **Cloud e DevOps**<br>
 <img src="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,nginx,linux" alt="AWS, Azure, Docker, GitHub Actions, Nginx e Linux">
 
-**Ferramentas**<br>
-<img src="https://skillicons.dev/icons?i=git,github,rider,vscode,notion" alt="Git, GitHub, Rider, VS Code e Notion">
-
 </div>
 
 ## 🐍 Contribuições
