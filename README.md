@@ -48,25 +48,6 @@ Construo aplicações de ponta a ponta, com o backend como ponto forte e foco no
 **Ferramentas**<br>
 <img src="https://skillicons.dev/icons?i=git,github,rider,vscode,notion" alt="Git, GitHub, Rider, VS Code e Notion">
 
-**Também no dia a dia**<br>
-![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge)
-![xUnit](https://img.shields.io/badge/xUnit-5E2750?style=for-the-badge)
-![Testcontainers](https://img.shields.io/badge/Testcontainers-291A3F?style=for-the-badge)
-![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge)
-![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge)
-![Amazon Bedrock](https://img.shields.io/badge/Amazon_Bedrock-01A88D?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-
-**Arquitetura e padrões**<br>
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-0E75B6?style=for-the-badge)
-![DDD](https://img.shields.io/badge/DDD-0E75B6?style=for-the-badge)
-![SOLID](https://img.shields.io/badge/SOLID-0E75B6?style=for-the-badge)
-![Transactional Outbox](https://img.shields.io/badge/Transactional_Outbox-0E75B6?style=for-the-badge)
-![Mensageria](https://img.shields.io/badge/Mensageria-0E75B6?style=for-the-badge)
-
 </div>
 
 ## 🐍 Contribuições
